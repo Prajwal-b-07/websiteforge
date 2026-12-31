@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1>{{ page.headings[0] if page.headings else brief.business_name }}</h1>
+    <p>{{ brief.business_name }} delivers {{ brief.brand_tone }} {{ brief.niche }} solutions for {{ brief.target_audience }} in {{ brief.location }}.</p>
+    <a href="/contact" class="btn btn-primary">Get Started Today</a>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">About {{ brief.business_name }}</h2>
+    <p class="section-subtitle">
+      Located in {{ brief.location }}, {{ brief.business_name }} specializes in {{ brief.niche }} tailored to {{ brief.target_audience }}.
+    </p>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Why Choose Us</h3>
+        <ul class="feature-list">
+          {% for goal in brief.goals %}
+          <li>{{ goal }}</li>
+          {% endfor %}
+          <li>Dedicated {{ brief.brand_tone }} service in {{ brief.location }}</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Who We Serve</h3>
+        <p>We partner with {{ brief.target_audience }} who need reliable {{ brief.niche }} expertise and measurable results.</p>
+        <p style="margin-top: 1rem;">
+          <a href="/about" class="btn btn-secondary">Learn More About Us</a>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Our Core Services</h2>
+    <p class="section-subtitle">Explore how {{ brief.business_name }} supports your goals across {{ brief.location }}.</p>
+    <div class="grid grid-3">
+      {% for service in brief.services %}
+      <article class="card">
+        <h3>{{ service }}</h3>
+        <p>Professional {{ service }} solutions designed for {{ brief.target_audience }} with a {{ brief.brand_tone }} approach.</p>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Client Testimonials</h2>
+    <p class="section-subtitle">Feedback from {{ brief.target_audience }} we have helped in {{ brief.location }}.</p>
+    <div class="grid grid-2">
+      <blockquote class="card">
+        <p>"{{ brief.business_name }} transformed how we approach {{ brief.niche }}. Their {{ brief.brand_tone }} team exceeded expectations."</p>
+        <footer style="margin-top: 0.75rem; font-weight: 600;">— Local Client, {{ brief.location }}</footer>
+      </blockquote>
+      <blockquote class="card">
+        <p>"Clear communication, dependable delivery, and tailored {{ brief.services[0] if brief.services else brief.niche }} support."</p>
+        <footer style="margin-top: 0.75rem; font-weight: 600;">— Verified Partner</footer>
+      </blockquote>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <p class="section-subtitle">{{ page.primary_question }}</p>
+    <div class="faq-list">
+      {% for item in page.faq_items %}
+      <details class="faq-item">
+        <summary>{{ item.question }}</summary>
+        <p>{{ item.answer }}</p>
+      </details>
+      {% endfor %}
+    </div>
+    <div style="text-align: center; margin-top: 2rem;">
+      <a href="/faq" class="btn btn-secondary">View All FAQs</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="text-align: center;">
+  <div class="container">
+    <h2 class="section-title">Ready to Work With {{ brief.business_name }}?</h2>
+    <p class="section-subtitle">Reach out to discuss your {{ brief.niche }} needs in {{ brief.location }}.</p>
+    <a href="/contact" class="btn btn-secondary">Contact Us Now</a>
+  </div>
+</section>
+{% endblock %}

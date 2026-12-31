@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1>{{ page.headings[0] if page.headings else "Frequently Asked Questions" }}</h1>
+    <p>Clear answers about {{ brief.business_name }}, our {{ brief.niche }} services, and working with us in {{ brief.location }}.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Common Questions &amp; Answers</h2>
+    <p class="section-subtitle">{{ page.primary_question }} Click any question below to expand the answer.</p>
+    <div class="faq-list">
+      {% for item in page.faq_items %}
+      <details class="faq-item" open>
+        <summary>{{ item.question }}</summary>
+        <p>{{ item.answer }}</p>
+      </details>
+      {% endfor %}
+      {% for service in brief.services %}
+      <details class="faq-item">
+        <summary>How does {{ brief.business_name }} deliver {{ service }}?</summary>
+        <p>We deliver {{ service }} for {{ brief.target_audience }} in {{ brief.location }} using a {{ brief.brand_tone }} process tailored to your goals.</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt" style="text-align: center;">
+  <div class="container">
+    <h2 class="section-title">Still Have Questions?</h2>
+    <p class="section-subtitle">Our {{ brief.location }} team is happy to answer any specific questions about {{ brief.niche }}.</p>
+    <a href="/contact" class="btn btn-secondary">Contact Our Team</a>
+  </div>
+</section>
+{% endblock %}

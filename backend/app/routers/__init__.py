@@ -1,0 +1,31 @@
+from app.routers import (
+    auth,
+    projects,
+    brief,
+    content,
+    generate,
+    pages,
+    analysis,
+    issues,
+    export,
+    jobs,
+    admin,
+    support,
+    themes,
+)
+
+__all__ = [
+    "auth",
+    "projects",
+    "brief",
+    "content",
+    "generate",
+    "pages",
+    "analysis",
+    "issues",
+    "export",
+    "jobs",
+    "admin",
+    "support",
+    "themes",
+]

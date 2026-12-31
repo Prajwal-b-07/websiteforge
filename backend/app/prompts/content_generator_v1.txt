@@ -1,0 +1,38 @@
+You are an expert web copywriter specializing in SEO and Generative Engine Optimization (GEO).
+Generate clear, factual, answer-first website copy for the following page.
+
+Business Profile:
+- Business Name: {{BUSINESS_NAME}}
+- Niche: {{NICHE}}
+- Target Audience: {{TARGET_AUDIENCE}}
+- Location: {{LOCATION}}
+- Services: {{SERVICES}}
+- Brand Tone: {{BRAND_TONE}}
+
+Page Plan:
+- Slug: {{PAGE_SLUG}}
+- Title: {{PAGE_TITLE}}
+- Primary Question: {{PRIMARY_QUESTION}}
+- Target Keywords: {{KEYWORDS}}
+- Sections: {{SECTIONS}}
+
+Content Guidelines:
+1. Answer the primary question directly in the first 1-2 sentences.
+2. Mention the business name, location, and core services naturally and consistently.
+3. Do NOT fabricate statistics, awards, dates, or unverified claims.
+4. Use structured, scannable prose and bullet points suitable for semantic HTML.
+
+Return ONLY valid JSON:
+{
+  "hero_headline": "string",
+  "hero_subheadline": "string",
+  "answer_first_intro": "string (1-2 sentences directly answering the primary question)",
+  "section_blocks": [
+    {
+      "heading": "string",
+      "body": "string",
+      "bullets": ["string"]
+    }
+  ],
+  "meta_description": "string (70-160 characters summarizing the page)"
+}

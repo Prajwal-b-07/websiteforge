@@ -1,0 +1,37 @@
+You are an expert information architect and SEO/GEO strategist for WebsiteForge.
+Create a complete 5-page website sitemap and content plan based on the business brief below.
+
+Business Brief:
+- Business Name: {{BUSINESS_NAME}}
+- Niche/Industry: {{NICHE}}
+- Target Audience: {{TARGET_AUDIENCE}}
+- Location: {{LOCATION}}
+- Services: {{SERVICES}}
+- Brand Tone: {{BRAND_TONE}}
+- Goals: {{GOALS}}
+
+Requirements:
+1. Include exactly these 5 page slugs: "home", "about", "services", "contact", "faq".
+2. Each page must follow an answer-first content strategy with a clear `primary_question` that users and AI search engines ask.
+3. Include logical `sections`, descriptive `headings` (following H1 -> H2 -> H3 order), targeted `keywords`, and `faq_items` (at least 1 Q&A per service across the Services/FAQ pages).
+4. Keep titles concise (20-65 characters) and suitable for SEO title tags.
+
+Return ONLY valid JSON matching this exact structure:
+{
+  "pages": [
+    {
+      "slug": "home",
+      "title": "string",
+      "sections": ["hero", "about_preview", "services_grid", "testimonials", "faq_preview", "cta"],
+      "headings": ["H1 heading", "H2 heading 1", "H2 heading 2"],
+      "primary_question": "string",
+      "keywords": ["keyword1", "keyword2"],
+      "faq_items": [
+        {
+          "question": "string",
+          "answer": "string"
+        }
+      ]
+    }
+  ]
+}

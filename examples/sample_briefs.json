@@ -1,0 +1,59 @@
+[
+  {
+    "business_name": "Hearth & Crumb Bakery",
+    "niche": "bakery",
+    "target_audience": "Local families, coffee lovers, and event hosts seeking fresh sourdough bread and custom celebration cakes",
+    "location": "Indiranagar, Bengaluru",
+    "services": [
+      "Artisan Sourdough Loaves",
+      "Custom Celebration Cakes",
+      "Morning Pastries & Espresso Bar",
+      "Corporate Breakfast Catering"
+    ],
+    "brand_tone": "Warm, welcoming, and craft-focused",
+    "goals": [
+      "Increase daily walk-in foot traffic",
+      "Generate custom cake pre-order inquiries",
+      "Highlight local organic ingredients and baking schedule"
+    ],
+    "raw_input": "We run Hearth & Crumb Bakery in Indiranagar, Bengaluru. We bake artisan sourdough loaves, morning pastries with an espresso bar, custom celebration cakes, and corporate breakfast catering for local families and event hosts. Our tone is warm, welcoming, and craft-focused, and we want more walk-ins and custom cake orders."
+  },
+  {
+    "business_name": "Apex Scholars Tutoring",
+    "niche": "tutoring",
+    "target_audience": "High school students (Grades 9-12) and parents preparing for board exams, JEE, and SAT",
+    "location": "Jayanagar, Bengaluru",
+    "services": [
+      "1-on-1 Mathematics & Physics Coaching",
+      "Board Exam Preparation Batches",
+      "SAT & Competitive Entrance Mentoring",
+      "Weekly Diagnostic Mock Tests"
+    ],
+    "brand_tone": "Encouraging, structured, and academically rigorous",
+    "goals": [
+      "Book free diagnostic assessment sessions",
+      "Build parent trust with transparent curriculum details",
+      "Showcase small-batch mentoring and flexible schedules"
+    ],
+    "raw_input": "Apex Scholars Tutoring in Jayanagar, Bengaluru helps Grade 9-12 students and parents prepare for board exams, JEE, and SAT. We offer 1-on-1 math and physics coaching, board exam prep batches, SAT mentoring, and weekly diagnostic mock tests. Our tone is encouraging and structured, and our goal is to get students to book a free diagnostic assessment."
+  },
+  {
+    "business_name": "CareFirst Family Clinic",
+    "niche": "clinic",
+    "target_audience": "Residents, working professionals, and senior citizens seeking accessible primary and preventive healthcare",
+    "location": "Koramangala, Bengaluru",
+    "services": [
+      "General Physician Consultations",
+      "Preventive Health Checkups",
+      "Pediatric & Immunization Care",
+      "Chronic Diabetes & Hypertension Management"
+    ],
+    "brand_tone": "Compassionate, clear, and clinically trustworthy",
+    "goals": [
+      "Simplify online appointment booking",
+      "Answer common patient questions about checkups and clinic hours",
+      "Communicate physician credentials and patient-first care clearly"
+    ],
+    "raw_input": "CareFirst Family Clinic in Koramangala, Bengaluru provides general physician consultations, preventive health checkups, pediatric and immunization care, and chronic diabetes and hypertension management for families and seniors. Our tone is compassionate, clear, and trustworthy, and we want patients to easily book appointments and understand clinic hours."
+  }
+]

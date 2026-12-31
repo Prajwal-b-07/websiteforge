@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1>{{ page.headings[0] if page.headings else "Our " ~ brief.niche ~ " Services" }}</h1>
+    <p>{{ brief.business_name }} provides tailored {{ brief.niche }} solutions for {{ brief.target_audience }} in {{ brief.location }}.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Detailed Service Offerings</h2>
+    <p class="section-subtitle">{{ page.primary_question }}</p>
+    <div class="grid grid-3">
+      {% for service in brief.services %}
+      <article class="card">
+        <h3>{{ service }}</h3>
+        <p>Comprehensive {{ service }} tailored for {{ brief.target_audience }} in {{ brief.location }}.</p>
+        <ul class="feature-list" style="margin-top: 0.75rem;">
+          <li>Customized {{ service }} roadmap</li>
+          <li>{{ brief.brand_tone | capitalize }} execution and reporting</li>
+        </ul>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">How We Work</h2>
+    <p class="section-subtitle">A clear, collaborative process from discovery to delivery.</p>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>1. Discovery</h3>
+        <p>We review your goals, audience, and {{ brief.niche }} requirements in {{ brief.location }}.</p>
+      </div>
+      <div class="card">
+        <h3>2. Implementation</h3>
+        <p>Our team executes your tailored plan with {{ brief.brand_tone }} care and transparency.</p>
+      </div>
+      <div class="card">
+        <h3>3. Optimization</h3>
+        <p>Ongoing measurement ensures your investment continues to deliver results.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="text-align: center;">
+  <div class="container">
+    <h2 class="section-title">Start Your Project Today</h2>
+    <p class="section-subtitle">Connect with {{ brief.business_name }} to discuss your {{ brief.niche }} goals.</p>
+    <a href="/contact" class="btn btn-secondary">Request a Quote</a>
+  </div>
+</section>
+{% endblock %}

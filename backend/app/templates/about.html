@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section class="hero">
+  <div class="container">
+    <h1>{{ page.headings[0] if page.headings else "About " ~ brief.business_name }}</h1>
+    <p>{{ brief.business_name }} is a {{ brief.brand_tone }} {{ brief.niche }} provider serving {{ brief.target_audience }} in {{ brief.location }}.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Our Story</h2>
+    <p class="section-subtitle">
+      Founded to serve {{ brief.target_audience }} in {{ brief.location }}, {{ brief.business_name }} brings clarity and expertise to {{ brief.niche }}.
+    </p>
+    <div class="grid grid-2">
+      <div class="card">
+        <h3>Our Mission</h3>
+        <p>We help {{ brief.target_audience }} achieve lasting success through dependable {{ brief.niche }} services.</p>
+        <ul class="feature-list" style="margin-top: 0.75rem;">
+          {% for goal in brief.goals %}
+          <li>{{ goal }}</li>
+          {% endfor %}
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Our Vision</h3>
+        <p>To be the most trusted {{ brief.niche }} partner in {{ brief.location }}, known for our {{ brief.brand_tone }} service and measurable outcomes.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2 class="section-title">Our Team &amp; Expertise</h2>
+    <p class="section-subtitle">Specialists dedicated to {{ brief.services | join(', ') }}.</p>
+    <div class="grid grid-3">
+      <div class="card">
+        <h3>Leadership Team</h3>
+        <p>Experienced {{ brief.niche }} strategists focused on client outcomes in {{ brief.location }}.</p>
+      </div>
+      <div class="card">
+        <h3>Delivery Specialists</h3>
+        <p>Hands-on practitioners executing {{ brief.services[0] if brief.services else brief.niche }} with precision.</p>
+      </div>
+      <div class="card">
+        <h3>Client Success</h3>
+        <p>Dedicated advisors supporting {{ brief.target_audience }} every step of the way.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="text-align: center;">
+  <div class="container">
+    <h2 class="section-title">Partner With {{ brief.business_name }}</h2>
+    <p class="section-subtitle">Let us help you reach your goals in {{ brief.location }}.</p>
+    <a href="/contact" class="btn btn-secondary">Schedule a Consultation</a>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,40 @@
+# Environment & Secret Files (never commit credentials)
+.env
+.env.*
+!.env.example
+!.env.local.example
+*.pem
+*.key
+
+# Python / Backend Artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.coverage
+htmlcov/
+backend/storage/
+
+# Node.js / Next.js Artifacts
+node_modules/
+.next/
+out/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tsbuildinfo
+
+# Duplicate Backups & Large Archives
+backend - Copy/
+frontend - Copy/
+*.zip
+tmp/
+temp/
+
+# OS & Editor Metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
